@@ -334,7 +334,7 @@ def display_menu():
     print("4. Update Order Status")
     print("5. Add More Items to Existing Order")
     print("6. Apply Discount to Order")
-    print("7. Generate Customer Bill")
+    print("7. Generate the Customer Bill")
     print("8. View Pending Orders")
     print("9. View Completed Orders")
     print("10. Calculate Total Sales")
